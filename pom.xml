@@ -7,11 +7,11 @@
   <groupId>.com</groupId>
   <artifactId>OnlineCourseManagementSystem</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  <packaging></packaging>
+  <packaging>war</packaging>
 
   <name>OnlineCourseManagementSystem Maven Webapp</name>
   <!-- FIXME change it to the project's website -->
-  <url>http://www.example.com</url>
+  <url>https://github.com/kprathyusha2000/Online-Course-Management-System</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -32,7 +32,19 @@
     <artifactId>javax.servlet-api</artifactId>
     <version>4</version>
     <scope>provided</scope>
-	
+	</dependency>
+	<!-- https://mvnrepository.com/artifact/javax.servlet/javax.servlet-api -->
+<dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>javax.servlet-api</artifactId>
+    <version>4.0.1</version>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-core</artifactId>
+    <version>3.0.0-beta3</version>
+</dependency>
   </dependencies>
 
   <build>
